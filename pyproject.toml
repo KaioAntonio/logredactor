@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.9"
 license = { file = "LICENSE" }
 authors = [
-  { name = "Your Name" }
+  { name = "KaioAntonio" }
 ]
 keywords = ["logging", "redaction", "security", "privacy", "masking"]
 classifiers = [
@@ -29,9 +29,9 @@ classifiers = [
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/your-user/logredactor"
-Repository = "https://github.com/your-user/logredactor"
-Issues = "https://github.com/your-user/logredactor/issues"
+Homepage = "https://github.com/KaioAntonio/logredactor"
+Repository = "https://github.com/KaioAntonio/logredactor"
+Issues = "https://github.com/KaioAntonio/logredactor/issues"
 
 [project.optional-dependencies]
 dev = [
